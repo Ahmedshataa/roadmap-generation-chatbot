@@ -1,0 +1,4 @@
+streamlit>=1.40
+scikit-learn>=1.5
+# optional, only for the LLM intro (set LLM_API_KEY):
+# langchain-openai>=0.2

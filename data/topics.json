@@ -1,0 +1,1176 @@
+{
+ "topics": [
+  {
+   "id": "python-basics",
+   "title": "Python basics",
+   "domain": "programming",
+   "level": "beginner",
+   "hours": 20,
+   "prereqs": [],
+   "keywords": "python syntax variables loops functions lists dicts beginner programming",
+   "summary": "Variables, control flow, functions and the core data structures.",
+   "resources": [
+    {
+     "title": "The Python Tutorial",
+     "url": "https://docs.python.org/3/tutorial/",
+     "type": "docs"
+    },
+    {
+     "title": "CS50's Introduction to Programming with Python",
+     "url": "https://cs50.harvard.edu/python/",
+     "type": "course"
+    },
+    {
+     "title": "Kaggle Python",
+     "url": "https://www.kaggle.com/learn/python",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "python-oop",
+   "title": "Object-oriented Python",
+   "domain": "programming",
+   "level": "beginner",
+   "hours": 8,
+   "prereqs": [
+    "python-basics"
+   ],
+   "keywords": "classes objects oop inheritance python",
+   "summary": "Classes, objects, inheritance and when to use them.",
+   "resources": [
+    {
+     "title": "Python Tutorial: Classes",
+     "url": "https://docs.python.org/3/tutorial/classes.html",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "git",
+   "title": "Git and GitHub",
+   "domain": "programming",
+   "level": "beginner",
+   "hours": 6,
+   "prereqs": [],
+   "keywords": "git github version control commits branches pull request",
+   "summary": "Track changes, branch, merge and share code on GitHub.",
+   "resources": [
+    {
+     "title": "Pro Git book",
+     "url": "https://git-scm.com/book/en/v2",
+     "type": "book"
+    },
+    {
+     "title": "Learn Git Branching",
+     "url": "https://learngitbranching.js.org/",
+     "type": "interactive"
+    }
+   ]
+  },
+  {
+   "id": "command-line",
+   "title": "Command line",
+   "domain": "programming",
+   "level": "beginner",
+   "hours": 4,
+   "prereqs": [],
+   "keywords": "terminal shell bash command line linux",
+   "summary": "Navigate files and run tools from a terminal.",
+   "resources": [
+    {
+     "title": "The Missing Semester: Shell",
+     "url": "https://missing.csail.mit.edu/2020/course-shell/",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "sql",
+   "title": "SQL",
+   "domain": "data",
+   "level": "beginner",
+   "hours": 10,
+   "prereqs": [],
+   "keywords": "sql database query select join group by",
+   "summary": "Query relational data with SELECT, JOIN and GROUP BY.",
+   "resources": [
+    {
+     "title": "SQLBolt",
+     "url": "https://sqlbolt.com/",
+     "type": "interactive"
+    },
+    {
+     "title": "Kaggle Intro to SQL",
+     "url": "https://www.kaggle.com/learn/intro-to-sql",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "linear-algebra",
+   "title": "Linear algebra",
+   "domain": "math",
+   "level": "beginner",
+   "hours": 15,
+   "prereqs": [],
+   "keywords": "linear algebra vectors matrices eigenvalues math",
+   "summary": "Vectors, matrices and transformations, the language of ML.",
+   "resources": [
+    {
+     "title": "Essence of Linear Algebra (3Blue1Brown)",
+     "url": "https://www.3blue1brown.com/topics/linear-algebra",
+     "type": "video"
+    },
+    {
+     "title": "Khan Academy Linear Algebra",
+     "url": "https://www.khanacademy.org/math/linear-algebra",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "calculus",
+   "title": "Calculus for ML",
+   "domain": "math",
+   "level": "beginner",
+   "hours": 12,
+   "prereqs": [],
+   "keywords": "calculus derivatives gradients chain rule math",
+   "summary": "Derivatives, gradients and the chain rule behind training.",
+   "resources": [
+    {
+     "title": "Essence of Calculus (3Blue1Brown)",
+     "url": "https://www.3blue1brown.com/topics/calculus",
+     "type": "video"
+    },
+    {
+     "title": "Khan Academy Multivariable Calculus",
+     "url": "https://www.khanacademy.org/math/multivariable-calculus",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "probability-stats",
+   "title": "Probability and statistics",
+   "domain": "math",
+   "level": "beginner",
+   "hours": 15,
+   "prereqs": [],
+   "keywords": "probability statistics distributions hypothesis testing math",
+   "summary": "Distributions, expectation, sampling and hypothesis tests.",
+   "resources": [
+    {
+     "title": "Khan Academy Statistics and Probability",
+     "url": "https://www.khanacademy.org/math/statistics-probability",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "numpy",
+   "title": "NumPy",
+   "domain": "data",
+   "level": "beginner",
+   "hours": 6,
+   "prereqs": [
+    "python-basics"
+   ],
+   "keywords": "numpy arrays vectorization numerical python",
+   "summary": "Fast arrays and vectorized math.",
+   "resources": [
+    {
+     "title": "NumPy: the absolute basics for beginners",
+     "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "pandas",
+   "title": "Pandas",
+   "domain": "data",
+   "level": "beginner",
+   "hours": 10,
+   "prereqs": [
+    "python-basics",
+    "numpy"
+   ],
+   "keywords": "pandas dataframe data cleaning analysis csv",
+   "summary": "Load, clean, filter and summarize tabular data.",
+   "resources": [
+    {
+     "title": "Pandas getting started tutorials",
+     "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/",
+     "type": "docs"
+    },
+    {
+     "title": "Kaggle Pandas",
+     "url": "https://www.kaggle.com/learn/pandas",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "data-viz",
+   "title": "Data visualization",
+   "domain": "data",
+   "level": "beginner",
+   "hours": 6,
+   "prereqs": [
+    "pandas"
+   ],
+   "keywords": "matplotlib seaborn charts plots visualization",
+   "summary": "Plot data to see patterns and explain results.",
+   "resources": [
+    {
+     "title": "Matplotlib tutorials",
+     "url": "https://matplotlib.org/stable/tutorials/index.html",
+     "type": "docs"
+    },
+    {
+     "title": "Kaggle Data Visualization",
+     "url": "https://www.kaggle.com/learn/data-visualization",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "eda",
+   "title": "Exploratory data analysis",
+   "domain": "data",
+   "level": "intermediate",
+   "hours": 8,
+   "prereqs": [
+    "pandas",
+    "data-viz",
+    "probability-stats"
+   ],
+   "keywords": "eda exploratory analysis outliers correlation missing values",
+   "summary": "Find missing values, outliers and relationships before modeling.",
+   "resources": [
+    {
+     "title": "Kaggle Data Cleaning",
+     "url": "https://www.kaggle.com/learn/data-cleaning",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "ml-intro",
+   "title": "Machine learning fundamentals",
+   "domain": "ml",
+   "level": "beginner",
+   "hours": 10,
+   "prereqs": [
+    "python-basics",
+    "pandas"
+   ],
+   "keywords": "machine learning supervised unsupervised train test overfitting",
+   "summary": "Supervised vs unsupervised learning, train/test splits, overfitting.",
+   "resources": [
+    {
+     "title": "Google Machine Learning Crash Course",
+     "url": "https://developers.google.com/machine-learning/crash-course",
+     "type": "course"
+    },
+    {
+     "title": "Kaggle Intro to Machine Learning",
+     "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "scikit-learn",
+   "title": "Scikit-learn",
+   "domain": "ml",
+   "level": "beginner",
+   "hours": 10,
+   "prereqs": [
+    "ml-intro",
+    "numpy"
+   ],
+   "keywords": "scikit-learn sklearn models pipeline fit predict",
+   "summary": "Train, evaluate and tune classic models with one consistent API.",
+   "resources": [
+    {
+     "title": "scikit-learn tutorials",
+     "url": "https://scikit-learn.org/stable/tutorial/index.html",
+     "type": "docs"
+    },
+    {
+     "title": "scikit-learn user guide",
+     "url": "https://scikit-learn.org/stable/user_guide.html",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "regression",
+   "title": "Regression",
+   "domain": "ml",
+   "level": "beginner",
+   "hours": 8,
+   "prereqs": [
+    "scikit-learn",
+    "linear-algebra"
+   ],
+   "keywords": "regression linear ridge lasso predict price continuous",
+   "summary": "Predict numbers with linear and regularized models.",
+   "resources": [
+    {
+     "title": "scikit-learn: Linear models",
+     "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "classification",
+   "title": "Classification",
+   "domain": "ml",
+   "level": "beginner",
+   "hours": 8,
+   "prereqs": [
+    "scikit-learn",
+    "probability-stats"
+   ],
+   "keywords": "classification logistic regression svm knn classify",
+   "summary": "Predict categories with logistic regression, SVMs and k-NN.",
+   "resources": [
+    {
+     "title": "scikit-learn: Supervised learning",
+     "url": "https://scikit-learn.org/stable/supervised_learning.html",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "trees-ensembles",
+   "title": "Decision trees and ensembles",
+   "domain": "ml",
+   "level": "intermediate",
+   "hours": 8,
+   "prereqs": [
+    "classification",
+    "regression"
+   ],
+   "keywords": "decision tree random forest gradient boosting xgboost ensemble",
+   "summary": "Random forests and gradient boosting, the strongest tools for tabular data.",
+   "resources": [
+    {
+     "title": "scikit-learn: Ensembles",
+     "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+     "type": "docs"
+    },
+    {
+     "title": "Kaggle Intermediate Machine Learning",
+     "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "model-evaluation",
+   "title": "Model evaluation and tuning",
+   "domain": "ml",
+   "level": "intermediate",
+   "hours": 6,
+   "prereqs": [
+    "classification",
+    "regression"
+   ],
+   "keywords": "cross validation metrics precision recall hyperparameter tuning grid search",
+   "summary": "Cross-validation, the right metric, and hyperparameter search.",
+   "resources": [
+    {
+     "title": "scikit-learn: Model selection and evaluation",
+     "url": "https://scikit-learn.org/stable/model_selection.html",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "feature-engineering",
+   "title": "Feature engineering",
+   "domain": "ml",
+   "level": "intermediate",
+   "hours": 6,
+   "prereqs": [
+    "eda",
+    "scikit-learn"
+   ],
+   "keywords": "feature engineering encoding scaling feature selection",
+   "summary": "Create, encode and select features that help models learn.",
+   "resources": [
+    {
+     "title": "Kaggle Feature Engineering",
+     "url": "https://www.kaggle.com/learn/feature-engineering",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "unsupervised",
+   "title": "Clustering and dimensionality reduction",
+   "domain": "ml",
+   "level": "intermediate",
+   "hours": 6,
+   "prereqs": [
+    "scikit-learn",
+    "linear-algebra"
+   ],
+   "keywords": "clustering kmeans pca unsupervised dimensionality reduction",
+   "summary": "Group similar items and compress features with k-means and PCA.",
+   "resources": [
+    {
+     "title": "scikit-learn: Unsupervised learning",
+     "url": "https://scikit-learn.org/stable/unsupervised_learning.html",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "nn-basics",
+   "title": "Neural network basics",
+   "domain": "dl",
+   "level": "intermediate",
+   "hours": 8,
+   "prereqs": [
+    "calculus",
+    "linear-algebra",
+    "ml-intro"
+   ],
+   "keywords": "neural networks backpropagation gradient descent deep learning basics",
+   "summary": "Neurons, layers, loss functions and backpropagation.",
+   "resources": [
+    {
+     "title": "Neural Networks (3Blue1Brown)",
+     "url": "https://www.3blue1brown.com/topics/neural-networks",
+     "type": "video"
+    },
+    {
+     "title": "Kaggle Intro to Deep Learning",
+     "url": "https://www.kaggle.com/learn/intro-to-deep-learning",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "pytorch",
+   "title": "PyTorch",
+   "domain": "dl",
+   "level": "intermediate",
+   "hours": 12,
+   "prereqs": [
+    "nn-basics",
+    "numpy"
+   ],
+   "keywords": "pytorch tensors training loop deep learning framework",
+   "summary": "Tensors, autograd and writing a training loop.",
+   "resources": [
+    {
+     "title": "PyTorch: Learn the Basics",
+     "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "tensorflow",
+   "title": "TensorFlow and Keras",
+   "domain": "dl",
+   "level": "intermediate",
+   "hours": 12,
+   "prereqs": [
+    "nn-basics",
+    "numpy"
+   ],
+   "keywords": "tensorflow keras deep learning framework",
+   "summary": "Build and train networks with the Keras API.",
+   "resources": [
+    {
+     "title": "TensorFlow tutorials",
+     "url": "https://www.tensorflow.org/tutorials",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "dl-practice",
+   "title": "Practical deep learning",
+   "domain": "dl",
+   "level": "intermediate",
+   "hours": 20,
+   "prereqs": [
+    "pytorch"
+   ],
+   "keywords": "deep learning practice fastai projects training",
+   "summary": "Train real models end to end and learn what works in practice.",
+   "resources": [
+    {
+     "title": "Practical Deep Learning for Coders (fast.ai)",
+     "url": "https://course.fast.ai/",
+     "type": "course"
+    },
+    {
+     "title": "Dive into Deep Learning",
+     "url": "https://d2l.ai/",
+     "type": "book"
+    }
+   ]
+  },
+  {
+   "id": "cnn",
+   "title": "Convolutional networks",
+   "domain": "cv",
+   "level": "intermediate",
+   "hours": 10,
+   "prereqs": [
+    "pytorch"
+   ],
+   "keywords": "cnn convolution image classification computer vision",
+   "summary": "Convolutions, pooling and image classifiers.",
+   "resources": [
+    {
+     "title": "CS231n notes",
+     "url": "https://cs231n.github.io/",
+     "type": "course"
+    },
+    {
+     "title": "Kaggle Computer Vision",
+     "url": "https://www.kaggle.com/learn/computer-vision",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "opencv",
+   "title": "OpenCV",
+   "domain": "cv",
+   "level": "beginner",
+   "hours": 6,
+   "prereqs": [
+    "python-basics",
+    "numpy"
+   ],
+   "keywords": "opencv image processing filters camera computer vision",
+   "summary": "Read, transform and analyze images and video.",
+   "resources": [
+    {
+     "title": "OpenCV-Python tutorials",
+     "url": "https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "cv-advanced",
+   "title": "Detection and segmentation",
+   "domain": "cv",
+   "level": "advanced",
+   "hours": 12,
+   "prereqs": [
+    "cnn"
+   ],
+   "keywords": "object detection segmentation yolo vision transformers",
+   "summary": "Find and outline objects in images.",
+   "resources": [
+    {
+     "title": "Hugging Face Computer Vision Course",
+     "url": "https://huggingface.co/learn/computer-vision-course",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "rnn-sequences",
+   "title": "Sequence models",
+   "domain": "dl",
+   "level": "intermediate",
+   "hours": 6,
+   "prereqs": [
+    "pytorch"
+   ],
+   "keywords": "rnn lstm sequence time series",
+   "summary": "RNNs and LSTMs for sequences and time series.",
+   "resources": [
+    {
+     "title": "Dive into Deep Learning: RNNs",
+     "url": "https://d2l.ai/chapter_recurrent-neural-networks/index.html",
+     "type": "book"
+    }
+   ]
+  },
+  {
+   "id": "nlp-basics",
+   "title": "NLP fundamentals",
+   "domain": "nlp",
+   "level": "intermediate",
+   "hours": 8,
+   "prereqs": [
+    "ml-intro",
+    "python-basics"
+   ],
+   "keywords": "nlp text tokenization embeddings text classification",
+   "summary": "Tokenization, embeddings and text classification.",
+   "resources": [
+    {
+     "title": "Hugging Face LLM Course",
+     "url": "https://huggingface.co/learn/llm-course",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "transformers",
+   "title": "Transformers",
+   "domain": "nlp",
+   "level": "intermediate",
+   "hours": 10,
+   "prereqs": [
+    "nn-basics",
+    "nlp-basics"
+   ],
+   "keywords": "transformers attention bert gpt architecture",
+   "summary": "Attention and the transformer architecture behind modern LLMs.",
+   "resources": [
+    {
+     "title": "The Illustrated Transformer",
+     "url": "https://jalammar.github.io/illustrated-transformer/",
+     "type": "article"
+    },
+    {
+     "title": "Dive into Deep Learning: Attention",
+     "url": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html",
+     "type": "book"
+    }
+   ]
+  },
+  {
+   "id": "hugging-face",
+   "title": "Hugging Face ecosystem",
+   "domain": "nlp",
+   "level": "intermediate",
+   "hours": 8,
+   "prereqs": [
+    "transformers",
+    "pytorch"
+   ],
+   "keywords": "hugging face transformers library models hub datasets pipelines",
+   "summary": "Use pretrained models, datasets and pipelines from the Hub.",
+   "resources": [
+    {
+     "title": "Hugging Face LLM Course",
+     "url": "https://huggingface.co/learn/llm-course",
+     "type": "course"
+    },
+    {
+     "title": "Transformers docs",
+     "url": "https://huggingface.co/docs/transformers/index",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "prompt-engineering",
+   "title": "Prompt engineering",
+   "domain": "llm",
+   "level": "beginner",
+   "hours": 4,
+   "prereqs": [],
+   "keywords": "prompt engineering prompts few shot chain of thought llm",
+   "summary": "Write prompts that get reliable answers from LLMs.",
+   "resources": [
+    {
+     "title": "Prompt Engineering Guide",
+     "url": "https://www.promptingguide.ai/",
+     "type": "guide"
+    }
+   ]
+  },
+  {
+   "id": "llm-apis",
+   "title": "Building with LLM APIs",
+   "domain": "llm",
+   "level": "intermediate",
+   "hours": 6,
+   "prereqs": [
+    "python-basics",
+    "prompt-engineering"
+   ],
+   "keywords": "llm api chat completion tokens openai anthropic groq",
+   "summary": "Call LLMs from code, handle tokens, costs and errors.",
+   "resources": [
+    {
+     "title": "Anthropic docs: Build with Claude",
+     "url": "https://docs.anthropic.com/en/docs/intro",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "langchain",
+   "title": "LangChain",
+   "domain": "llm",
+   "level": "intermediate",
+   "hours": 8,
+   "prereqs": [
+    "llm-apis"
+   ],
+   "keywords": "langchain chains retrievers tools llm framework",
+   "summary": "Compose prompts, models, retrievers and tools.",
+   "resources": [
+    {
+     "title": "LangChain tutorials",
+     "url": "https://python.langchain.com/docs/tutorials/",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "embeddings-vectordb",
+   "title": "Embeddings and vector search",
+   "domain": "llm",
+   "level": "intermediate",
+   "hours": 6,
+   "prereqs": [
+    "nlp-basics",
+    "linear-algebra"
+   ],
+   "keywords": "embeddings vector database similarity search faiss chroma",
+   "summary": "Turn text into vectors and search by meaning.",
+   "resources": [
+    {
+     "title": "Sentence Transformers docs",
+     "url": "https://www.sbert.net/",
+     "type": "docs"
+    },
+    {
+     "title": "FAISS wiki",
+     "url": "https://github.com/facebookresearch/faiss/wiki",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "rag",
+   "title": "Retrieval-augmented generation (RAG)",
+   "domain": "llm",
+   "level": "intermediate",
+   "hours": 8,
+   "prereqs": [
+    "langchain",
+    "embeddings-vectordb"
+   ],
+   "keywords": "rag retrieval augmented generation documents chatbot grounding",
+   "summary": "Ground LLM answers in your own documents.",
+   "resources": [
+    {
+     "title": "LangChain: Build a RAG app",
+     "url": "https://python.langchain.com/docs/tutorials/rag/",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "fine-tuning",
+   "title": "Fine-tuning LLMs",
+   "domain": "llm",
+   "level": "advanced",
+   "hours": 12,
+   "prereqs": [
+    "hugging-face"
+   ],
+   "keywords": "fine tuning lora peft training llm",
+   "summary": "Adapt a model to your task with LoRA and PEFT.",
+   "resources": [
+    {
+     "title": "PEFT docs",
+     "url": "https://huggingface.co/docs/peft/index",
+     "type": "docs"
+    },
+    {
+     "title": "Hugging Face LLM Course",
+     "url": "https://huggingface.co/learn/llm-course",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "ai-agents",
+   "title": "AI agents",
+   "domain": "llm",
+   "level": "advanced",
+   "hours": 10,
+   "prereqs": [
+    "langchain",
+    "rag"
+   ],
+   "keywords": "ai agents tools function calling agentic workflows",
+   "summary": "LLMs that plan, call tools and act in steps.",
+   "resources": [
+    {
+     "title": "Hugging Face AI Agents Course",
+     "url": "https://huggingface.co/learn/agents-course",
+     "type": "course"
+    },
+    {
+     "title": "Building effective agents (Anthropic)",
+     "url": "https://www.anthropic.com/engineering/building-effective-agents",
+     "type": "article"
+    }
+   ]
+  },
+  {
+   "id": "llm-evaluation",
+   "title": "Evaluating LLM apps",
+   "domain": "llm",
+   "level": "advanced",
+   "hours": 5,
+   "prereqs": [
+    "rag"
+   ],
+   "keywords": "evaluation llm hallucination testing metrics",
+   "summary": "Measure answer quality and catch hallucinations.",
+   "resources": [
+    {
+     "title": "Anthropic docs: Define success and build evaluations",
+     "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/develop-tests",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "n8n",
+   "title": "Workflow automation with n8n",
+   "domain": "llm",
+   "level": "beginner",
+   "hours": 5,
+   "prereqs": [],
+   "keywords": "n8n automation workflow no code integrations",
+   "summary": "Connect apps and AI steps into automated workflows.",
+   "resources": [
+    {
+     "title": "n8n docs",
+     "url": "https://docs.n8n.io/",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "streamlit",
+   "title": "Streamlit apps",
+   "domain": "deploy",
+   "level": "beginner",
+   "hours": 4,
+   "prereqs": [
+    "python-basics"
+   ],
+   "keywords": "streamlit web app dashboard demo ui",
+   "summary": "Turn a Python script into a shareable web app.",
+   "resources": [
+    {
+     "title": "Streamlit: Get started",
+     "url": "https://docs.streamlit.io/get-started",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "fastapi",
+   "title": "APIs with FastAPI",
+   "domain": "deploy",
+   "level": "intermediate",
+   "hours": 6,
+   "prereqs": [
+    "python-oop"
+   ],
+   "keywords": "fastapi rest api backend serve model",
+   "summary": "Serve models and data behind a REST API.",
+   "resources": [
+    {
+     "title": "FastAPI tutorial",
+     "url": "https://fastapi.tiangolo.com/tutorial/",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "docker",
+   "title": "Docker",
+   "domain": "deploy",
+   "level": "intermediate",
+   "hours": 6,
+   "prereqs": [
+    "command-line"
+   ],
+   "keywords": "docker containers deployment images",
+   "summary": "Package an app and its dependencies into a container.",
+   "resources": [
+    {
+     "title": "Docker: Get started",
+     "url": "https://docs.docker.com/get-started/",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "mlops",
+   "title": "MLOps basics",
+   "domain": "deploy",
+   "level": "advanced",
+   "hours": 10,
+   "prereqs": [
+    "docker",
+    "model-evaluation"
+   ],
+   "keywords": "mlops experiment tracking model registry monitoring deployment",
+   "summary": "Track experiments, version models and monitor them in production.",
+   "resources": [
+    {
+     "title": "MLflow docs",
+     "url": "https://mlflow.org/docs/latest/index.html",
+     "type": "docs"
+    },
+    {
+     "title": "Made With ML",
+     "url": "https://madewithml.com/",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "testing",
+   "title": "Testing Python code",
+   "domain": "programming",
+   "level": "intermediate",
+   "hours": 4,
+   "prereqs": [
+    "python-basics"
+   ],
+   "keywords": "pytest unit tests testing quality",
+   "summary": "Write unit tests with pytest so changes stay safe.",
+   "resources": [
+    {
+     "title": "pytest: Get started",
+     "url": "https://docs.pytest.org/en/stable/getting-started.html",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "html-css",
+   "title": "HTML and CSS",
+   "domain": "web",
+   "level": "beginner",
+   "hours": 12,
+   "prereqs": [],
+   "keywords": "html css web pages layout frontend",
+   "summary": "Structure and style web pages.",
+   "resources": [
+    {
+     "title": "MDN Learn web development",
+     "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "javascript",
+   "title": "JavaScript",
+   "domain": "web",
+   "level": "beginner",
+   "hours": 15,
+   "prereqs": [
+    "html-css"
+   ],
+   "keywords": "javascript js dom browser frontend",
+   "summary": "Make pages interactive.",
+   "resources": [
+    {
+     "title": "MDN JavaScript Guide",
+     "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+     "type": "docs"
+    },
+    {
+     "title": "javascript.info",
+     "url": "https://javascript.info/",
+     "type": "book"
+    }
+   ]
+  },
+  {
+   "id": "react",
+   "title": "React",
+   "domain": "web",
+   "level": "intermediate",
+   "hours": 12,
+   "prereqs": [
+    "javascript"
+   ],
+   "keywords": "react components hooks frontend ui",
+   "summary": "Build interfaces from components.",
+   "resources": [
+    {
+     "title": "react.dev: Learn",
+     "url": "https://react.dev/learn",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "typescript",
+   "title": "TypeScript",
+   "domain": "web",
+   "level": "intermediate",
+   "hours": 6,
+   "prereqs": [
+    "javascript"
+   ],
+   "keywords": "typescript types frontend backend",
+   "summary": "Add types to JavaScript to catch bugs early.",
+   "resources": [
+    {
+     "title": "TypeScript Handbook",
+     "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+     "type": "docs"
+    }
+   ]
+  },
+  {
+   "id": "nextjs",
+   "title": "Next.js",
+   "domain": "web",
+   "level": "advanced",
+   "hours": 10,
+   "prereqs": [
+    "react",
+    "typescript"
+   ],
+   "keywords": "nextjs full stack react framework deploy",
+   "summary": "Full-stack React apps with routing and server rendering.",
+   "resources": [
+    {
+     "title": "Next.js Learn",
+     "url": "https://nextjs.org/learn",
+     "type": "course"
+    }
+   ]
+  },
+  {
+   "id": "kaggle-practice",
+   "title": "Kaggle competitions",
+   "domain": "ml",
+   "level": "intermediate",
+   "hours": 15,
+   "prereqs": [
+    "trees-ensembles",
+    "feature-engineering"
+   ],
+   "keywords": "kaggle competitions practice projects portfolio",
+   "summary": "Practice on real datasets and learn from top notebooks.",
+   "resources": [
+    {
+     "title": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn/",
+     "type": "course"
+    },
+    {
+     "title": "Kaggle competitions",
+     "url": "https://www.kaggle.com/competitions",
+     "type": "practice"
+    }
+   ]
+  }
+ ],
+ "goals": {
+  "ml-engineer": {
+   "title": "Machine Learning Engineer",
+   "keywords": "machine learning engineer ml engineer data scientist",
+   "targets": [
+    "trees-ensembles",
+    "model-evaluation",
+    "feature-engineering",
+    "pytorch",
+    "fastapi",
+    "mlops",
+    "testing",
+    "git"
+   ]
+  },
+  "data-scientist": {
+   "title": "Data Scientist",
+   "keywords": "data scientist data analysis analyst statistics",
+   "targets": [
+    "eda",
+    "sql",
+    "trees-ensembles",
+    "model-evaluation",
+    "unsupervised",
+    "kaggle-practice"
+   ]
+  },
+  "llm-engineer": {
+   "title": "LLM / GenAI Engineer",
+   "keywords": "llm engineer generative ai genai chatbot rag",
+   "targets": [
+    "rag",
+    "ai-agents",
+    "llm-evaluation",
+    "fine-tuning",
+    "streamlit",
+    "fastapi",
+    "git"
+   ]
+  },
+  "ai-agents": {
+   "title": "AI Agents Developer",
+   "keywords": "ai agents agentic automation",
+   "targets": [
+    "ai-agents",
+    "llm-evaluation",
+    "n8n",
+    "fastapi",
+    "docker",
+    "git"
+   ]
+  },
+  "cv-engineer": {
+   "title": "Computer Vision Engineer",
+   "keywords": "computer vision cv image detection",
+   "targets": [
+    "opencv",
+    "cnn",
+    "cv-advanced",
+    "dl-practice",
+    "fastapi",
+    "git"
+   ]
+  },
+  "deep-learning": {
+   "title": "Deep Learning Engineer",
+   "keywords": "deep learning neural networks dl",
+   "targets": [
+    "dl-practice",
+    "cnn",
+    "rnn-sequences",
+    "transformers",
+    "git"
+   ]
+  },
+  "web-dev": {
+   "title": "Full-stack Web Developer",
+   "keywords": "web developer frontend full stack website build sites",
+   "targets": [
+    "nextjs",
+    "sql",
+    "docker",
+    "git",
+    "testing"
+   ]
+  }
+ }
+}
