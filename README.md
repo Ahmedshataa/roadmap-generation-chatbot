@@ -5,6 +5,13 @@ A chatbot that turns "what I want to become" into a week-by-week learning roadma
 > *I want to be an LLM engineer, I know Python and git, 10 hours a week*
 > → **LLM / GenAI Engineer**: 21 topics in order, packed into 18 weeks, each with links to free courses and docs.
 
+
+## Screenshots
+
+| A roadmap in English | ...and in Arabic |
+|---|---|
+| ![English roadmap](docs/screenshots/roadmap-2-plan.jpg) | ![Arabic request](docs/screenshots/roadmap-3-arabic.jpg) |
+
 ## How it works
 
 1. **Parse** the message: the goal, hours per week (`10 hours a week`, `ساعتين في اليوم`), and what you already know (`I know Python`, `بعرف بايثون`).
